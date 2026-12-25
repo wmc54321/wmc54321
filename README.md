@@ -14,7 +14,7 @@ Bachelor of Engineering, Software Engineering - _Aug 2013 - Jul 2017_
 
 ## 🎨Where am I working?
 
-**Salesforce**  
+**Salesforce @_San Francisco_**  
 Software Engineer - _Aug 2025 -_  
 
 **Meta, formerly Facebook @_Menlo Park_**  
